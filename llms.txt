@@ -1,0 +1,19 @@
+# watermarked-healthtech-document-sharing
+
+> Python workflow for watermarking appointment PDFs and issuing expiring download links.
+
+## What this repository proves
+
+User outcome: A typed business workflow for safe external appointment-document sharing.
+Use case: appointment document sharing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.pdf.watermark`
+
+Infrai capabilities used: pdf.watermark, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_share_workflow.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
